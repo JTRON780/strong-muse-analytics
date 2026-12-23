@@ -1,0 +1,6 @@
+node_modules/
+strong-mcp/
+*.log
+Strong-Progress.txt
+strong-export.json
+.DS_Store

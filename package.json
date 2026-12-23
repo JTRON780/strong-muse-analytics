@@ -1,0 +1,12 @@
+{
+  "name": "strong-muse-analytics",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Syncs Strong workout data via strong-cli and generates Strong-Progress.txt analytics for Meta Muse.",
+  "scripts": {
+    "once": "node strong_muse.mjs --once",
+    "daily": "node strong_muse.mjs --daily",
+    "test": "node --test strong_muse.test.mjs"
+  }
+}
